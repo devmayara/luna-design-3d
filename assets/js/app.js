@@ -132,7 +132,7 @@
                         <img src="${product.image}" alt="${product.imageAlt}" loading="lazy" style="object-position:${product.imagePosition}">
                         <span class="absolute top-3 left-3 text-[9px] uppercase tracking-[0.14em] bg-luna-bg/90 px-3 py-2">${product.categoryLabel}</span>
                         <button type="button" onclick="openProductModal(${product.id})" aria-label="Ver detalhes de ${product.name}" class="absolute bottom-3 right-3 bg-luna-bg text-luna-black text-[9px] uppercase tracking-[0.13em] px-4 py-3 hover:bg-luna-black hover:text-luna-white transition-colors">
-                            Ver detalhes <span aria-hidden="true">↗</span>
+                            Ver detalhes <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
                         </button>
                     </div>
                     <div class="px-2 pt-5 pb-2 flex-1 flex flex-col">

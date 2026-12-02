@@ -285,6 +285,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     
     <script src="assets/js/tailwind.config.js"></script>
 
@@ -333,9 +334,7 @@
             <!-- Ações Header (Sacola + CTA + Menu Mobile) -->
             <div class="flex items-center space-x-4">
                 <button id="cart-toggle" onclick="toggleCartModal()" class="relative p-2.5 text-luna-black hover:bg-luna-surface rounded-full transition-colors" aria-label="Sacola de compras" aria-controls="cart-modal" aria-expanded="false">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/>
-                    </svg>
+                    <i class="fa-solid fa-bag-shopping text-lg" aria-hidden="true"></i>
                     <span id="cart-badge" aria-live="polite" class="hidden absolute top-1 right-1 w-4 h-4 bg-luna-black text-luna-white text-[10px] flex items-center justify-center rounded-full">0</span>
                 </button>
 
@@ -345,9 +344,7 @@
 
                 <!-- Botão Menu Mobile -->
                 <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2.5 text-luna-black focus:outline-none" aria-label="Abrir menu" aria-controls="mobile-menu" aria-expanded="false">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5"/>
-                    </svg>
+                    <i class="fa-solid fa-bars text-lg" aria-hidden="true"></i>
                 </button>
             </div>
         </div>
@@ -383,7 +380,7 @@
                     <div class="mt-9 flex flex-wrap items-center gap-5">
                         <a href="#colecao" class="button-press inline-flex items-center gap-6 bg-luna-black text-luna-white text-[10px] uppercase tracking-[0.18em] px-6 py-4 rounded-full hover:bg-luna-gray">
                             Explorar coleção
-                            <span aria-hidden="true">↗</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
                         </a>
                         <a href="#manifesto" class="text-[10px] uppercase tracking-[0.17em] border-b border-luna-black/30 pb-1 hover:border-luna-black transition-colors">O atelier LUNA</a>
                     </div>
@@ -557,7 +554,7 @@
                     </p>
                 </div>
                 <button onclick="openCustomOrderModal()" class="button-press w-full md:w-auto flex items-center justify-between gap-10 bg-luna-bg text-luna-black text-[9px] uppercase tracking-[0.16em] px-6 py-4 hover:bg-luna-white">
-                    Solicitar orçamento <span aria-hidden="true">↗</span>
+                    Solicitar orçamento <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
                 </button>
             </div>
         </div>
@@ -586,9 +583,11 @@
                         Beleza funcional em cada detalhe. Objetos de decoração escultóricos criados por impressão 3D sustentável.
                     </p>
                     <div class="pt-2">
-                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 text-xs uppercase tracking-widest-md text-luna-white hover:text-luna-gray transition-colors">
-                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                            <span>@lunadesignobjects</span>
+                        <a href="https://www.instagram.com/luna.design3d/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da LUNA" class="inline-flex items-center space-x-2 text-xs uppercase tracking-widest-md text-luna-white hover:text-luna-gray transition-colors">
+                            <i class="fa-brands fa-instagram text-base" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@luna.design3d" target="_blank" rel="noopener noreferrer" aria-label="TikTok da LUNA" class="inline-flex items-center space-x-2 text-xs uppercase tracking-widest-md text-luna-white hover:text-luna-gray transition-colors">
+                            <i class="fa-brands fa-tiktok text-base" aria-hidden="true"></i>
                         </a>
                     </div>
                 </div>
@@ -641,7 +640,7 @@
     <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-luna-black/60 backdrop-blur-sm p-4">
         <div role="dialog" aria-modal="true" aria-labelledby="modal-heading" class="bg-luna-surface max-h-[90vh] max-w-2xl w-full overflow-y-auto shadow-2xl border border-luna-white relative">
             <button onclick="closeProductModal()" aria-label="Fechar detalhes do produto" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-luna-bg flex items-center justify-center text-luna-black hover:bg-luna-black hover:text-luna-white transition-colors z-10">
-                &#10005;
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
             </button>
             <div id="modal-content" class="grid grid-cols-1 md:grid-cols-2">
                 <!-- Conteúdo injetado dinamicamente -->
@@ -655,7 +654,7 @@
             <div>
                 <div class="flex items-center justify-between pb-6 border-b border-luna-black/10">
                     <h3 id="cart-heading" class="font-display text-3xl text-luna-black">Sua sacola</h3>
-                    <button onclick="toggleCartModal()" aria-label="Fechar sacola" class="p-2 text-luna-gray hover:text-luna-black">&#10005;</button>
+                    <button onclick="toggleCartModal()" aria-label="Fechar sacola" class="p-2 text-luna-gray hover:text-luna-black"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
                 </div>
                 <div id="cart-items-container" class="py-6 space-y-4 max-h-[60vh] overflow-y-auto">
                     <!-- Itens da sacola -->
@@ -676,7 +675,7 @@
     <!-- MODAL SOB ENCOMENDA -->
     <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-luna-black/60 backdrop-blur-sm p-4">
         <div role="dialog" aria-modal="true" aria-labelledby="custom-heading" class="bg-luna-surface max-w-lg w-full p-8 sm:p-10 shadow-2xl relative">
-            <button onclick="closeCustomOrderModal()" aria-label="Fechar solicitação de orçamento" class="absolute top-6 right-6 text-luna-gray hover:text-luna-black">&#10005;</button>
+            <button onclick="closeCustomOrderModal()" aria-label="Fechar solicitação de orçamento" class="absolute top-6 right-6 text-luna-gray hover:text-luna-black"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
             <span class="text-[10px] uppercase tracking-widest-lg text-luna-gray">Atendimento Exclusivo</span>
             <h3 id="custom-heading" class="font-display text-3xl text-luna-black mt-1 mb-4">Projeto sob encomenda</h3>
             <p class="text-sm text-luna-gray font-light mb-6">Conte-nos sobre o ambiente ou a peça desejada. Retornaremos em até 24h úteis.</p>
