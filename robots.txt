@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://luna-design-3d.app/sitemap.xml
+Sitemap: https://luna-design-3d.vercel.app/sitemap.xml
